@@ -1,3 +1,5 @@
+### Table of Content
+
 * [Login](https://github.com/robo360/Game/wiki/Login-&-Signup)
 * [List view & Navigation](https://github.com/robo360/Game/wiki/List-View-&-Navigation)
 * [Recommendation](https://github.com/robo360/Game/wiki/Recommendation)
