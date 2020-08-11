@@ -2,6 +2,8 @@
 ### Description
 **Game** is an app that allows users to form community around their favorites sports such as Basketball, soccer, and more to organize and participate team sports games.
 
+![List View & Navigation](https://i.ibb.co/dbKVqjd/list-view.gif)
+
 ### App Evaluation
 - **Category:** Sports/ Entertainment 
 - **Mobile:** Mobile only 
