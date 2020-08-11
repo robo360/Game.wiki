@@ -8,4 +8,4 @@
    * [Map view](https://github.com/robo360/Game/wiki/Map-View)
    * [Search view](https://github.com/robo360/Game/wiki/Search)
    * [Profile View](https://github.com/robo360/Game/wiki/Profile)
-   * [Content Generation)(https://github.com/robo360/Game/wiki/Content-Generation)
+   * [Content Generation](https://github.com/robo360/Game/wiki/Content-Generation)
