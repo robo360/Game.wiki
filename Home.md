@@ -1,6 +1,3 @@
-Game
----
-
 ## Overview
 ### Description
 Game is an app that allows users to form community around their favorites sports such as Basketball, soccer, and more to organize and participate team sports games.
