@@ -2,9 +2,10 @@
  * [Product Specifications](https://github.com/robo360/Game/wiki/Product-Specifications)
  * [Models](https://github.com/robo360/Game/wiki/Models)
  * [Features](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Roadmap)
-   * [Login](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
-   * [List view/Navigation](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Init-mode)
-   * [Recommendation](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
-   * [Map view](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
-   * [Search view]
-   * [Profile View]
+   * [Login](https://github.com/robo360/Game/wiki/Login-&-Signup)
+   * [List view & Navigation](https://github.com/robo360/Game/wiki/List-View-&-Navigation)
+   * [Recommendation](https://github.com/robo360/Game/wiki/Recommendation)
+   * [Map view](https://github.com/robo360/Game/wiki/Map-View)
+   * [Search view](https://github.com/robo360/Game/wiki/Search)
+   * [Profile View](https://github.com/robo360/Game/wiki/Profile)
+   * [Content Generation)(https://github.com/robo360/Game/wiki/Content-Generation)
